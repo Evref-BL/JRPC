@@ -49,10 +49,6 @@ BaselineOfJRPC >> setUpPackages: spec [
 { #category : 'baselines' }
 BaselineOfJRPC >> setUpServerDeploymentPackages: spec [
 
-	spec for: #'pharo6.x' do: [
-			spec
-				package: 'JRPC-Server-Pharo6';
-				group: 'Server-Deployment' with: 'JRPC-Server-Pharo6' ].
 	spec
 		package: 'JRPC-Server-Core' with: [ spec requires: 'JRPC-Common' ];
 		group: 'Server-Deployment' with: 'JRPC-Server-Core'.
